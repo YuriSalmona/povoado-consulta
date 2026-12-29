@@ -78,4 +78,4 @@ e abrir http://localhost:8017.
 
 Ferramenta desenvolvida pelo Instituto Cerrados sobre os dados públicos da Plataforma
 Povoado. Ecossistema: [Sistema Cerrado](https://sistema-cerrado.streamlit.app/) ·
-[Painel de projetos](https://yurisalmona.github.io/painel-projetos/).
+[Painel de projetos](https://painel-projetos-ic.streamlit.app/).
