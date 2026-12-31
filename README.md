@@ -4,7 +4,9 @@ Ferramenta web estática de consulta às comunidades tradicionais do Cerrado da 
 **[Plataforma Povoado](https://dados.tonomapa.org.br/)** (iniciativa
 [Tô no Mapa](https://tonomapa.org.br/) — ISPN, Instituto Cerrados, Rede Cerrado).
 
-**Acesso:** https://yurisalmona.github.io/povoado-consulta/
+**Acesso:** https://povoado.cerrados.org (uso aberto, sem login; código privado). Publicada na Vercel; `.vercelignore` deixa fora os dados brutos e o script.
+
+O "Colabore" abre a mensagem no e-mail de quem escreve; destino em `EMAIL_COLABORE`, no `app.js`.
 
 ## O que faz
 

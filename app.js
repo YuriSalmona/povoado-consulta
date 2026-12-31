@@ -21,6 +21,7 @@ const DATA_EXTRACAO = "28/07/2026";
 const CORES_DONUT = ["#F76707", "#2E8B57", "#556B2F", "#22C55E", "#E85F00", "#FF7A45", "#8a8a8a", "#c9b98a"];
 
 /* ============================== utilidades ============================== */
+const EMAIL_COLABORE = "cerrados@cerrados.org";
 const $ = (sel) => document.querySelector(sel);
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
 const fmt = (n) => n.toLocaleString("pt-BR");
@@ -242,6 +243,15 @@ function montaPainel() {
   $("#guia-fechar").onclick = () => guia.classList.add("oculta");
   guia.addEventListener("click", (e) => { if (e.target === guia) guia.classList.add("oculta"); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") guia.classList.add("oculta"); });
+  $("#guia-colabore").onclick = () => guia.classList.add("oculta");
+
+  // Colabore: monta a mensagem no e-mail da própria pessoa; nada é enviado nem guardado pela página
+  $("#colabore").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const assunto = `Povoado: ${$("#col-assunto").value}`;
+    const corpo = `Comunidade e município: ${$("#col-onde").value.trim()}\n\n${$("#col-texto").value.trim()}`;
+    location.href = `mailto:${EMAIL_COLABORE}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+  });
 }
 
 function ativaAba(nome) {

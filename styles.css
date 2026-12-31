@@ -167,7 +167,21 @@ tbody tr:nth-child(even) { background: #fbf9f4; }
 .rodape a { color: var(--laranja-escuro); }
 
 /* ---------- responsivo ---------- */
+/* ---------- sobre e colabore ---------- */
+.sobre { max-width: 1500px; margin: 26px auto; padding: 0 22px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 22px; align-items: start; }
+.sobre > * { background: #fff; border: 1px solid var(--borda); border-radius: 12px; padding: 20px 24px; min-width: 0; }
+.sobre h2 { margin: 0 0 10px; color: var(--verde-oliva); font-size: 1.15rem; }
+.sobre p { line-height: 1.6; font-size: .93rem; margin: 0 0 12px; }
+.sobre a { color: #b84600; }
+.sobre-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.colabore select, .colabore textarea, .colabore input { width: 100%; font: inherit; font-size: .9rem; padding: 8px 10px; border: 1px solid var(--borda); border-radius: 8px; background: #fff; }
+.colabore button { margin: 12px 0 8px; }
+
 @media (max-width: 900px) {
+  .sobre { grid-template-columns: 1fr; padding: 0 12px; }
+  .topo-inner { flex-wrap: wrap; padding: 10px 14px; gap: 10px 12px; }
+  .topo-titulos { flex: 1; min-width: 0; }
+  .topo-acoes { margin-left: 0; width: 100%; flex-wrap: wrap; }
   .conteudo { grid-template-columns: 1fr; }
   .painel { max-height: none; border-right: none; border-bottom: 1px solid var(--borda); }
   .mapa-area { min-height: 55vh; }

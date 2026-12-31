@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Povoado · Consulta Territorial — Tô no Mapa</title>
+<meta name="description" content="Consulta aberta às comunidades tradicionais do Cerrado: 6.767 comunidades em 1.435 municípios, com fontes bibliográficas.">
 <link rel="icon" href="assets/logo_tonomapa.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/leaflet.draw.css">
@@ -20,7 +21,8 @@
     </div>
     <div class="topo-acoes">
       <button id="btn-guia" class="link-plataforma botao-guia">📖 Guia do usuário</button>
-      <a class="link-plataforma" href="https://dados.tonomapa.org.br/" target="_blank" rel="noopener">Plataforma Povoado ↗</a>
+      <a class="link-plataforma" href="#sobre">Sobre</a>
+      <a class="link-plataforma" href="#colabore">Colabore</a>
     </div>
   </div>
 </header>
@@ -69,10 +71,10 @@
       <ul class="guia-lista">
         <li>As comunidades são vinculadas a <strong>municípios</strong>, sem coordenada própria. Em consultas por desenho/arquivo, o resultado traz as comunidades dos <strong>municípios interceptados</strong> — a comunidade pode estar na parte do município fora da sua área.</li>
         <li>A base vem de <strong>fontes secundárias</strong> (revisão bibliográfica) e está em consolidação contínua — os números são um <strong>piso</strong>, não um censo.</li>
-        <li>Fonte a citar: <em>Plataforma Povoado (dados.tonomapa.org.br), iniciativa Tô no Mapa — dados extraídos em 28/07/2026.</em></li>
+        <li>Fonte a citar: <em>Plataforma Povoado, iniciativa Tô no Mapa. Dados extraídos em 28/07/2026.</em></li>
       </ul>
 
-      <p class="guia-rodape">Dúvidas ou sugestões sobre a base? Use o canal <a href="https://dados.tonomapa.org.br/colabore" target="_blank" rel="noopener">Colabore</a> da Plataforma Povoado.</p>
+      <p class="guia-rodape">Dúvidas ou sugestões sobre a base? Use o <a href="#colabore" id="guia-colabore">Colabore</a>, no fim da página.</p>
     </div>
   </div>
 </div>
@@ -189,8 +191,31 @@
 
   <div class="rel-nota">
     <h3>Nota metodológica</h3>
-    <p>As comunidades da base Povoado são vinculadas a <strong>municípios</strong>, sem coordenada geográfica própria. Em consultas espaciais (desenho ou arquivo), o resultado corresponde às comunidades dos <strong>municípios interceptados</strong> pela área informada — a área real de cada comunidade pode estar fora do recorte desenhado. Fonte: Plataforma Povoado (dados.tonomapa.org.br), iniciativa Tô no Mapa; dados extraídos em 28/07/2026. A base é colaborativa e está em consolidação contínua.</p>
+    <p>As comunidades da base Povoado são vinculadas a <strong>municípios</strong>, sem coordenada geográfica própria. Em consultas espaciais (desenho ou arquivo), o resultado corresponde às comunidades dos <strong>municípios interceptados</strong> pela área informada — a área real de cada comunidade pode estar fora do recorte desenhado. Fonte: Plataforma Povoado, iniciativa Tô no Mapa; dados extraídos em 28/07/2026. A base é colaborativa e está em consolidação contínua.</p>
   </div>
+</section>
+
+<section class="sobre no-print" id="sobre">
+  <div class="sobre-texto">
+    <h2>Sobre a Povoado</h2>
+    <p>A Povoado reúne o que livros, pesquisas, órgãos públicos e organizações já registraram sobre os povos e as comunidades tradicionais do Cerrado. Ela mostra em que municípios essas comunidades foram identificadas, a que segmentos pertencem e em que fonte cada uma aparece.</p>
+    <p>A plataforma faz parte da iniciativa <a href="https://tonomapa.org.br" target="_blank" rel="noopener">Tô no Mapa</a>. Enquanto o aplicativo Tô no Mapa recebe o mapeamento feito pelas próprias comunidades, a Povoado parte de fontes secundárias. Os números são um piso: a ausência de uma comunidade aqui não quer dizer que ela não exista.</p>
+    <p>A base está em revisão contínua, e correções são bem-vindas.</p>
+    <p class="sobre-links"><a href="https://drive.google.com/file/d/1DpJ-zdLdq428-rbc6XLiMtYGI0szMxXY/view" target="_blank" rel="noopener">Ler a metodologia</a>
+    <a href="https://tonomapa.org.br/wp-content/uploads/2025/10/Nota-Tecnica-Povos-e-Comunidades-Tradicionais-do-Cerrado.pdf" target="_blank" rel="noopener">Ler a Nota Técnica (outubro de 2025)</a></p>
+  </div>
+  <form class="colabore" id="colabore">
+    <h2>Colabore</h2>
+    <p>Faltou uma comunidade ou encontrou um erro? Conte para nós.</p>
+    <label class="rotulo" for="col-assunto">O que você quer fazer</label>
+    <select id="col-assunto"><option>Incluir uma comunidade</option><option>Corrigir uma informação</option><option>Tirar uma dúvida</option></select>
+    <label class="rotulo" for="col-onde">Comunidade e município</label>
+    <input type="text" id="col-onde" autocomplete="off">
+    <label class="rotulo" for="col-texto">Mensagem e, se tiver, a fonte</label>
+    <textarea id="col-texto" rows="4" required></textarea>
+    <button type="submit" class="botao-principal">Abrir no meu e-mail</button>
+    <p class="dica">O botão abre a mensagem pronta no seu e-mail, e é você quem envia. Esta página não guarda nenhum dado seu.</p>
+  </form>
 </section>
 
 <footer class="rodape">

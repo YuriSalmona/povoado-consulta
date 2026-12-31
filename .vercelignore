@@ -1,0 +1,7 @@
+.git
+.github
+*.py
+README.md
+CNAME
+.nojekyll
+dados/*_raw.json
